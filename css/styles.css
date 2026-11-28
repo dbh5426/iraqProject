@@ -17,11 +17,18 @@ body {
     background-color: white;
 }
 
+.site-top {
+    background-color: #ffffff;
+    border-bottom: 4px solid #a33333;
+    padding: 45px 60px;
+}
+
 /* Header */
 
+
 .site-header {
-    background-color: #333;
-    color: white;
+    background-color: transparent;
+    padding: 0;
 }
 
 .site-header h1 {
@@ -63,6 +70,10 @@ body {
     font-weight: 700;
     text-transform: uppercase;
     padding: 12px 15px;
+}
+
+.site-top .navbar {
+    background-color: transparent;
 }
 
 /* Main article */
